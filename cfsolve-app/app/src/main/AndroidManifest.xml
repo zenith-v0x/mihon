@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="cfsolve" android:allowBackup="false" android:extractNativeLibs="true">
+        <provider
+            android:name=".SolveProvider"
+            android:authorities="app.cfsolve.provider"
+            android:exported="true" />
+    </application>
+</manifest>

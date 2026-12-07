@@ -1,0 +1,47 @@
+name: cfsolve solver app
+on:
+  push:
+    paths: ["cfsolve-app/**", ".github/workflows/solver-app.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The solver source is private, so it is checked out here and never copied into this repo
+      - uses: actions/checkout@v4
+        with:
+          repository: zenith-v0x/cfsolve-selfheal
+          token: ${{ secrets.SYNC_PAT }}
+          path: cfsolve-app/cfsolve
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - name: Rust toolchain + Android target
+        working-directory: cfsolve-app/rust
+        run: |
+          rustup show
+          rustup target add aarch64-linux-android
+          cargo install cargo-ndk --locked
+      - name: Build native lib
+        working-directory: cfsolve-app/rust
+        run: cargo ndk -t arm64-v8a -o ../app/src/main/jniLibs build --release
+      - name: Bundle profile
+        run: |
+          mkdir -p cfsolve-app/app/src/main/assets
+          cp -r cfsolve-app/cfsolve/profiles cfsolve-app/app/src/main/assets/profiles
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.10.2" }
+      - name: Build APK
+        working-directory: cfsolve-app
+        run: |
+          gradle assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../cfsolve-solver.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: solver-nightly
+          name: cfsolve solver app (latest)
+          files: cfsolve-solver.apk

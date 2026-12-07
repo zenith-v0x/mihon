@@ -1,0 +1,6 @@
+cfsolve/
+app/src/main/jniLibs/
+app/src/main/assets/
+build/
+.gradle/
+rust/target/
