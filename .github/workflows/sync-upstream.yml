@@ -1,0 +1,40 @@
+name: Sync upstream
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_PAT }}   # PAT with repo + workflow scope (upstream changes workflow files)
+
+      - name: Merge upstream
+        id: merge
+        run: |
+          git config user.name  "sync-bot"
+          git config user.email "sync-bot@users.noreply.github.com"
+          git remote add upstream https://github.com/mihonapp/mihon.git
+          git fetch upstream
+          if git merge upstream/main --no-edit; then
+            git push origin HEAD:main
+          else
+            git merge --abort
+            echo "conflict=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open issue on conflict
+        if: steps.merge.outputs.conflict == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Upstream merge conflict" \
+            --body "Merging upstream/main failed. Only files outside the fork-only additions should conflict; resolve by hand."
