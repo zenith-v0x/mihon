@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 21
       - name: Apply cfsolve hook (fails if upstream moved the anchor)
         run: python3 scripts/apply-cf-hook.py
       - uses: gradle/actions/setup-gradle@v4
