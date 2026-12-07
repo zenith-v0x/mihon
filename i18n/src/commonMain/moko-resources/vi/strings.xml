@@ -345,7 +345,6 @@
     <string name="pref_clear_history">Xoá lịch sử</string>
     <string name="track_started_reading_date">Ngày bắt đầu</string>
     <string name="pref_incognito_mode">Chế độ ẩn danh</string>
-    <string name="pref_refresh_library_covers">Làm mới ảnh bìa trong thư viện</string>
     <string name="pref_dump_crash_logs">Chia sẻ ghi chép sự cố</string>
     <string name="pref_dump_crash_logs_summary">Lưu ghi chép lỗi vào file để chia sẻ với nhà phát triển</string>
     <string name="pref_incognito_mode_summary">Dừng lưu giữ lịch sử đọc</string>

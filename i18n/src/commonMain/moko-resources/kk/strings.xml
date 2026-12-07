@@ -375,7 +375,6 @@
     <string name="pref_dump_crash_logs">Қателер тіркеулерімен бөлісу</string>
     <string name="clear_database_completed">Жазбалар жойылды</string>
     <string name="database_clean">Тазалайтын түк жоқ</string>
-    <string name="pref_refresh_library_covers">Туындылар мұқабасын жаңарту</string>
     <string name="information_cloudflare_bypass_failure">Cloudflare айналып өтілмеді</string>
     <string name="information_webview_outdated">Жақсырақ үйлесімділік үшін WebView-ді жаңартыңыз</string>
     <string name="backup_restore_missing_trackers">Бақылау қызметіне кірілмеген:</string>

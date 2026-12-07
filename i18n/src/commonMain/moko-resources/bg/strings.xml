@@ -339,7 +339,6 @@
     <string name="viewer">Режим на четене</string>
     <string name="pref_category_for_this_series">За тази поредица</string>
     <string name="battery_optimization_setting_activity_not_found">Системните настройки не бяха отворени</string>
-    <string name="pref_refresh_library_covers">Обнови кориците</string>
     <string name="tracking_info">Еднопосочна синхронизация на прочетените глави. Установи проследяване за отделни манги от индивидуалния бутон за проследяване.</string>
     <string name="gray_background">Сиво</string>
     <string name="action_migrate">Мигрирай</string>

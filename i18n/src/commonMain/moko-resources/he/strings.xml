@@ -654,7 +654,6 @@
     <string name="appwidget_unavailable_locked">יישומון לא זמין כשנעילת האפליקציה מופעלת</string>
     <string name="pref_invalidate_download_cache_summary">הכרח את האפליקציה לבדוק מחדש פרקים שהורדו</string>
     <string name="pref_clear_webview_data">נקה מידע של WebView</string>
-    <string name="pref_refresh_library_covers">רענן כריכות ספרייה</string>
     <string name="has_results">בעל תוצאות</string>
     <string name="label_mean_score">ציון ממוצע</string>
     <string name="label_used">בשימוש</string>

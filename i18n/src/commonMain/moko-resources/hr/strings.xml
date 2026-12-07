@@ -340,7 +340,6 @@
     <string name="download_notifier_title_error">Greška</string>
     <string name="download_notifier_downloader_title">Preuzimanja</string>
     <string name="information_webview_outdated">Za bolju kompatibilnost, aktualiziraj WebView</string>
-    <string name="pref_refresh_library_covers">Aktualiziraj naslovnice biblioteke</string>
     <string name="sort_by_upload_date">Po datumu prijenosa</string>
     <string name="label_data">Podaci</string>
     <string name="backup_restore_missing_sources">Nedostaju izvori:</string>

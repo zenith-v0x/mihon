@@ -340,7 +340,6 @@
     <string name="pref_category_for_this_series">Для этой серии</string>
     <string name="gray_background">Серый</string>
     <string name="battery_optimization_setting_activity_not_found">Не удалось открыть настройки устройства</string>
-    <string name="pref_refresh_library_covers">Обновить обложки серий</string>
     <string name="tracking_info">Односторонняя синхронизация для обновления прогресса в сторонних сервисах отслеживания. Настройте отслеживание при помощи кнопки «Отслеживание».</string>
     <string name="sort_by_upload_date">Дата добавления</string>
     <string name="label_data">Данные</string>

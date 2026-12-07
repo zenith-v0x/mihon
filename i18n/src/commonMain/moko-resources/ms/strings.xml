@@ -341,7 +341,6 @@
     <string name="pref_category_for_this_series">Untuk siri ini</string>
     <string name="battery_optimization_setting_activity_not_found">Tetapan peranti tidak dapat dibuka</string>
     <string name="tracking_info">Penyegerakan satu hala untuk mengemas kini kemajuan bab dalam servis penjejak luaran. Sediakan penjejak untuk entri-entri secara bersendirian menggunakan butang penjejak dalam setiap entri.</string>
-    <string name="pref_refresh_library_covers">Segar semula muka hadapan pustaka</string>
     <string name="sort_by_upload_date">Mengikut tarikh muat naik</string>
     <string name="label_data">Data</string>
     <string name="backup_restore_missing_sources">Tiada sumber:</string>

@@ -402,7 +402,6 @@
     <string name="pref_show_navigation_mode">Montri plustavolon kun tuŝetzonoj</string>
     <string name="secure_screen">Sekura ekrano</string>
     <string name="lock_with_biometrics">Devigi malŝlosi</string>
-    <string name="pref_refresh_library_covers">Aktualigi kovrilojn en biblioteko</string>
     <string name="confirm_set_image_as_cover">Ĉu uzi ĉi tiun bildon kiel kovrilo?</string>
     <string name="notification_cover_update_failed">Aktualigo de kovrilo fiaskis</string>
     <string name="migration_dialog_what_to_include">Elekti datumojn por inkluzivi</string>

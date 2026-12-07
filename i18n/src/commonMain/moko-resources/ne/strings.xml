@@ -384,7 +384,6 @@
     <string name="local_filter_order_by">द्वारा अर्डर गर्नुहोस्</string>
     <string name="date">मिति</string>
     <string name="login_title">%1$s मा लगइन गर्नुहोस्</string>
-    <string name="pref_refresh_library_covers">पुस्तकालयका आवरणहरू रिफ्रेस गर्नुहोस्</string>
     <string name="notification_incognito_text">गुप्त मोड असक्षम गर्नुहोस्</string>
     <string name="unknown_error">अज्ञात त्रुटि</string>
     <string name="downloaded_chapters">डाउनलोड गरिएका अध्यायहरू</string>

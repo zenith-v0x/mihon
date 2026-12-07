@@ -358,7 +358,6 @@
     <string name="pref_category_auto_download">Descarga automática</string>
     <string name="pref_create_backup">Crear unha copia de seguridade</string>
     <string name="creating_backup_error">Non se puido facer a copia de seguridade</string>
-    <string name="pref_refresh_library_covers">Actualizar as portadas da biblioteca</string>
     <string name="invalid_backup_file">O arquivo da copia de seguridade non é válido:</string>
     <string name="pref_dns_over_https">DNS por HTTPS (DoH)</string>
     <string name="update_72hour">Cada 3 días</string>

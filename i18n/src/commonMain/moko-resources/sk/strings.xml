@@ -366,7 +366,6 @@
     <string name="pref_grayscale">Odtiene šedej</string>
     <string name="pref_highest">Najvyššie</string>
     <string name="backup_in_progress">Zálohovanie už prebieha</string>
-    <string name="pref_refresh_library_covers">Obnoviť obaly knižnice</string>
     <string name="logout_title">Odhlásiť sa z %1$s?</string>
     <string name="complete_list">Kompletný zoznam</string>
     <string name="file_picker_error">Nenašla sa žiadna aplikácia na výber súborov</string>

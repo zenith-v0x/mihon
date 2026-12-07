@@ -491,7 +491,6 @@
     <string name="ext_updates_pending">Eguneraketak egiteke</string>
     <string name="pref_cutout_short">Erakutsi edukia eremu ebakian</string>
     <string name="save_chapter_as_cbz">Gorde CBZ artxibo gisa</string>
-    <string name="pref_refresh_library_covers">Eguneratu liburutegiko manga azalak</string>
     <string name="pref_tablet_ui_mode">Tablet interfazea</string>
     <string name="share_page_info">%1$s: %2$s, %3$d orrialdea</string>
     <string name="information_empty_category_dialog">Oraindik ez duzu kategoriarik sortu.</string>

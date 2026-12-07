@@ -457,7 +457,6 @@
     <string name="pref_category_for_this_series">अस्यै धारावाहिकायै</string>
     <string name="pref_navigate_pan">पुटान्तरे प्लवतु</string>
     <string name="pref_landscape_zoom">अनुप्रस्थचित्रं सर्पकं करोतु</string>
-    <string name="pref_refresh_library_covers">ग्रन्थालयमाङ्गामुखचित्राणि नवीकरोतु</string>
     <string name="pref_dump_crash_logs">ध्वंसेतिवृत्तानि पातयतु</string>
     <string name="sort_by_upload_date">उपारोपिततिथ्या</string>
     <string name="error_saving_cover">मुखचित्ररक्षणे दोषः</string>

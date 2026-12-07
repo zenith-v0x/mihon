@@ -303,7 +303,6 @@
     <string name="battery_optimization_disabled">بهینه سازی باتری از قبل غیرفعال شده است</string>
     <string name="pref_disable_battery_optimization_summary">به بروزرسانی‌ها و پشتیبان‌گیری از کتابخانه در حالت پس زمینه کمک می‌کند</string>
     <string name="pref_disable_battery_optimization">غیر فعال کردن بهینه سازی باتری</string>
-    <string name="pref_refresh_library_covers">تازه کردن عکس روی جلد مانگاها</string>
     <string name="clear_database_completed">اطلاعات حذف شدند</string>
     <string name="pref_clear_database_summary">حذف سابقه برای مانگاهایی که در کتابخانه ذخیره نشده اند</string>
     <string name="pref_clear_database">پاک کردن پایگاه داده</string>

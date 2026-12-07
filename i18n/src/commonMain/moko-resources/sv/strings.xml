@@ -340,7 +340,6 @@
     <string name="pref_category_for_this_series">För denna serie</string>
     <string name="gray_background">Grå</string>
     <string name="battery_optimization_setting_activity_not_found">Det gick inte att öppna enhetsinställningarna</string>
-    <string name="pref_refresh_library_covers">Uppdatera bibliotekets omslag</string>
     <string name="tracking_info">Envägssynkronisering för att uppdatera kapitelläsförlopp hos externa spårningstjänster. Ställ in spårning för enskilda artiklar från deras spårningsknapp.</string>
     <string name="sort_by_upload_date">Efter uppladdningsdatum</string>
     <string name="label_data">Data</string>

@@ -308,7 +308,6 @@
     <string name="action_select_inverse">反向選擇</string>
     <string name="pref_library_update_refresh_metadata">自動重新整理中繼資料</string>
     <string name="pref_library_update_refresh_metadata_summary">更新書櫃時一併檢查封面與簡介是否有更動</string>
-    <string name="pref_refresh_library_covers">重新整理書櫃中的封面</string>
     <string name="ext_updates_pending">等待更新中</string>
     <string name="pref_disable_battery_optimization_summary">有助於背景更新書櫃與自動備份</string>
     <string name="pinned_sources">已釘選</string>

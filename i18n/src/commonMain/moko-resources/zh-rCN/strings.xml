@@ -340,7 +340,6 @@
     <string name="pref_category_for_this_series">本作品</string>
     <string name="viewer">阅读模式</string>
     <string name="battery_optimization_setting_activity_not_found">打开系统设置失败</string>
-    <string name="pref_refresh_library_covers">刷新书架封面</string>
     <string name="tracking_info">将阅读进度上传到第三方进度记录平台。在作品页面点击“进度记录”按钮即可设置。</string>
     <string name="sort_by_upload_date">按上传日期</string>
     <string name="label_data">数据</string>

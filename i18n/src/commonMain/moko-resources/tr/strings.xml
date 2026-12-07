@@ -341,7 +341,6 @@
     <string name="pref_category_for_this_series">Bu seri için</string>
     <string name="battery_optimization_setting_activity_not_found">Cihaz ayarları açılamadı</string>
     <string name="tracking_info">Bölüm ilerlemesini harici izleyici hizmetlerine güncellemek için tek yönlü eşitleme. Her girdinin izleme düğmesinden izlemeyi ayarlayın.</string>
-    <string name="pref_refresh_library_covers">Kitaplıktakilerin kapaklarını yenile</string>
     <string name="sort_by_upload_date">Yükleme tarihine göre</string>
     <string name="label_data">Veri</string>
     <string name="backup_restore_missing_sources">Eksik kaynaklar:</string>
@@ -765,14 +764,14 @@
     <string name="pref_mark_duplicate_read_chapter_read_new">Yeni bir bölüm geldiğinde</string>
     <string name="action_edit_notes">Notları düzenle</string>
     <string name="action_notes">Notlar</string>
-    <string name="notes_placeholder">…olduğu kısmı beğendim.</string>
+    <string name="notes_placeholder">Beğendiğim kısım…</string>
     <string name="possible_duplicates_title">Muhtemel yinelenenler</string>
     <string name="possible_duplicates_summary">Kitaplığınızda benzer isimli girdiler var.\n\nTaşımak için bir girdi seçin veya yine de ekleyin.</string>
     <string name="clear_database_history_warning">Kitaplıkta olmayan girdilerin okunmuş bölümleri ve ilerlemeleri kaybolacaktır</string>
     <string name="clear_database_text">Girdileri veri tabanından kaldırmak üzeresiniz</string>
     <string name="clear_db_exclude_read">Okunmuş bölümleri olan girdileri koru</string>
-    <string name="storage_failed_to_create_download_directory">İndirme dosya konumu oluşturulamadı</string>
-    <string name="storage_failed_to_create_directory">Dosya konumu oluşturulamadı: %s</string>
+    <string name="storage_failed_to_create_download_directory">İndirme dizini oluşturma başarısız oldu</string>
+    <string name="storage_failed_to_create_directory">Dizin oluşturma başarısız: %s</string>
     <string name="logging_in">Giriş yapılıyor…</string>
     <string name="pref_update_library_manga_titles">Kitaplıktaki mangaların başlıklarını kaynakla eşleşecek şekilde güncelle</string>
     <string name="pref_update_library_manga_titles_summary">Uyarı: Eğer bir manga yeniden adlandırılırsa (eğer mevcutsa) indirme sırasından kaldırılacaktır.</string>
@@ -949,4 +948,7 @@
     <string name="shader_parameters">Parametreler</string>
     <string name="shader_param_range">%1$s ile %2$s arası, varsayılan değer: %3$s</string>
     <string name="shader_param_default">Varsayılan: %1$s</string>
+    <string name="ext_unsupported">Uzantı desteklenmiyor</string>
+    <string name="ext_unsupported_install_message">Bu uzantı, uzantı kütüphanesinin daha eski bir sürümü için üretildi ve bu sürümde yüklenemiyor.\n\nUygulamayı güncellemeyi ya da uzantının daha yeni bir sürümünü yüklemeyi deneyin.</string>
+    <string name="scanlator_unknown_summary">Çeviren bilgisi bulunmayan bölümler</string>
 </resources>

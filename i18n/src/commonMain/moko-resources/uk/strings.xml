@@ -336,7 +336,6 @@
     <string name="downloaded_only_summary">Фільтрувати усі записи в вашій бібліотеці</string>
     <string name="check_for_updates">Перевірити оновлення</string>
     <string name="battery_optimization_setting_activity_not_found">Не вдалось відкрити налаштування пристрою</string>
-    <string name="pref_refresh_library_covers">Оновити обкладинки в бібліотеці</string>
     <string name="label_data">Дані</string>
     <string name="restoring_backup_canceled">Відновлення відмінено</string>
     <string name="restoring_backup_error">Відновлення бекапу не вдалось</string>

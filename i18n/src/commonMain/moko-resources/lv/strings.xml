@@ -356,7 +356,6 @@
     <string name="pref_dump_crash_logs">Dalīties ar avārijas žurnālu</string>
     <string name="pref_dump_crash_logs_summary">Saglabā kļūdu žurnālus failā priekš koplietošanas ar izstrādātājiem</string>
     <string name="pref_clear_chapter_cache">Notīrīt nodaļas kešatmiņu</string>
-    <string name="pref_refresh_library_covers">Atsvaidzināt bibliotēkas vākus</string>
     <string name="clear_database_completed">Ieraksti izdzēsti</string>
     <string name="empty_backup_error">Nav bibliotēkas ierakstu, ko dublēt</string>
     <string name="restoring_backup_canceled">Atjaunošana atcelta</string>
