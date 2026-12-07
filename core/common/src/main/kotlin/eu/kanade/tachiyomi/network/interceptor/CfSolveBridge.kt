@@ -3,6 +3,10 @@ package eu.kanade.tachiyomi.network.interceptor
 import android.content.Context
 import android.net.Uri
 import eu.kanade.tachiyomi.network.AndroidCookieJar
+import android.os.Handler
+import android.os.Looper
+import android.util.Log
+import android.widget.Toast
 import okhttp3.Cookie
 import okhttp3.Interceptor
 import okhttp3.Request
@@ -28,13 +32,26 @@ object CfSolveBridge {
         return request.newBuilder().header("User-Agent", ua).build()
     }
 
+    private fun report(context: Context, message: String) {
+        Log.i("CfSolve", message)
+        Handler(Looper.getMainLooper()).post { Toast.makeText(context, message, Toast.LENGTH_SHORT).show() }
+    }
+
     /** @return true if the solver app cleared the challenge and the cookies are saved; false means use the WebView. */
     fun tryClear(context: Context, request: Request, cookieJar: AndroidCookieJar): Boolean {
         val host = request.url.host
         uaByHost.remove(host)
         return try {
-            val out = context.contentResolver.call(AUTHORITY, "clear", request.url.toString(), null) ?: return false
-            if (out.getString("error") != null) return false
+            val out = context.contentResolver.call(AUTHORITY, "clear", request.url.toString(), null)
+            if (out == null) {
+                report(context, "cfsolve: solver app not reachable, using WebView")
+                return false
+            }
+            val error = out.getString("error")
+            if (error != null) {
+                report(context, "cfsolve failed: $error")
+                return false
+            }
             val ua = out.getString("ua") ?: return false
             val cookies = out.getStringArrayList("cookies").orEmpty().mapNotNull {
                 val i = it.indexOf('=')
@@ -44,11 +61,16 @@ object CfSolveBridge {
                     Cookie.Builder().name(it.substring(0, i)).value(it.substring(i + 1)).hostOnlyDomain(host).path("/").build()
                 }
             }
-            if (cookies.none { it.name == "cf_clearance" }) return false
+            if (cookies.none { it.name == "cf_clearance" }) {
+                report(context, "cfsolve: no cf_clearance returned, using WebView")
+                return false
+            }
             cookieJar.saveFromResponse(request.url, cookies)
             uaByHost[host] = ua
+            report(context, "cfsolve: cleared $host")
             true
-        } catch (_: Exception) {
+        } catch (e: Exception) {
+            report(context, "cfsolve: solver app not reachable, using WebView")
             false
         }
     }
